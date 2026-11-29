@@ -450,3 +450,23 @@ main {
         padding: 13px;
     }
 }
+
+/* Fixing the product image frim overlapping */
+.product-image {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    padding: 12px;
+    box-sizing: border-box;
+    display: block;
+}
